@@ -1,6 +1,6 @@
 {
   "name": "calcuris-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server exposing the Calcuris tax engines — US income tax & paycheck, US property tax, Canadian provincial income tax, Australian stamp duty & income tax, UK dividend tax. Real 2026 rates, no API key.",
   "type": "module",
   "bin": {
@@ -48,5 +48,6 @@
     "build": "tsc",
     "test": "node test/smoke.mjs",
     "prepublishOnly": "npm run build && npm test"
-  }
+  },
+  "mcpName": "io.github.tresor4k/calcuris-mcp"
 }
